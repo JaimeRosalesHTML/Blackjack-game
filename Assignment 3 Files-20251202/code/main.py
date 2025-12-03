@@ -6,6 +6,7 @@ import sys
 from game_logic import Game21
 
 class MainWindow(QMainWindow):
+#Abrar Farooqui
 
     def __init__(self):
         super().__init__()
