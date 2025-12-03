@@ -1,4 +1,4 @@
-from PyQt6.QtWidgets import QApplication, QMainWindow, QLabel
+from PyQt6.QtWidgets import QApplication, QMainWindow, QLabel, QWidget, QVBoxLayout, QHBoxLayout, QPushButton
 from PyQt6.QtCore import Qt
 import sys
 
@@ -21,7 +21,12 @@ class MainWindow(QMainWindow):
 
     def initUI(self):
         # Create and arrange widgets and layout. Remove pass when complete.
-        pass
+
+        central = QWidget()
+        self.setCentralWidget(central)
+        self.mainLayout = QVBoxLayout()
+        central.setLayout(self.mainLayout)
+
         # TODO: Dealer Section with cards
 
         # TODO: Player Section with cards
